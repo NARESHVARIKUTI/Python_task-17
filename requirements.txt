@@ -1,0 +1,8 @@
+import configparser
+import pyodbc
+import os
+import boto3, uuid
+from googleapiclient.discovery import build
+from google_auth_oauthlib.flow import InstalledAppFlow
+from google.auth.transport.requests import Request
+import base64, email, os, pickle
